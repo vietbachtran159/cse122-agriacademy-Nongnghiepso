@@ -1,0 +1,9 @@
+AgriAcademy — BTL-31 (CSE122)
+Thiết kế giao diện (Figma)
+
+Liên kết bản thiết kế: https://www.figma.com/file/XXXXXXXXXXXX/AgriAcademy-BTL-31
+
+Ghi chú:
+- Thay XXXXXXXXXXXX bằng mã tệp Figma thật của nhóm trước khi nộp.
+- Nếu chưa có bản Figma, có thể dùng ảnh chụp 23 màn hình đặt trong ../assets/screens/ và trỏ liên kết tới thư mục đó.
+- Bản thiết kế cần thể hiện tối thiểu: trang chủ, tổng quan sinh viên, lịch mùa vụ, nhật ký cây trồng, chẩn đoán sâu bệnh, bài tập tình huống, chấm bài, quản lý người dùng, bộ chọn vai trò.
